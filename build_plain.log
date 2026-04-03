@@ -1,0 +1,23 @@
+
+> frontend-engineer@0.0.0 build
+> vite build
+
+[36mvite v5.4.21 [32mbuilding for production...[36m[39m
+transforming...
+[32m✓[39m 5 modules transformed.
+[31mx[39m Build failed in 1.51s
+[31merror during build:
+[31m[vite:build-import-analysis] [plugin vite:build-import-analysis] src/store/useStore.js (12:111): Failed to parse source for import analysis because the content contains invalid JS syntax. If you are using JSX, make sure to name the file with the .jsx or .tsx extension.[31m
+file: [36mC:/Users/sruth/OneDrive/Desktop/Frontend_engineer/src/store/useStore.js:12:111[31m
+[33m
+10:   { id: '6', date: '2024-05-12', amount: 80, category: 'Transport', type: 'expense', title: 'Gas Station' },
+11:   { id: '7', date: '2024-05-14', amount: 250, category: 'Shopping', type: 'expense', title: 'Clothes' },
+12:   { id: '8', date: '2024-05-18', amount: 90, category: 'Groceries', type: 'expense', title: 'Trader Joe\\'s' },
+                                                                                                                   ^
+13: ];
+[31m
+    at getRollupError (file:///C:/Users/sruth/OneDrive/Desktop/Frontend_engineer/node_modules/rollup/dist/es/shared/parseAst.js:406:41)
+    at error (file:///C:/Users/sruth/OneDrive/Desktop/Frontend_engineer/node_modules/rollup/dist/es/shared/parseAst.js:402:42)
+    at Object.error (file:///C:/Users/sruth/OneDrive/Desktop/Frontend_engineer/node_modules/rollup/dist/es/shared/node-entry.js:22645:20)
+    at Object.error (file:///C:/Users/sruth/OneDrive/Desktop/Frontend_engineer/node_modules/rollup/dist/es/shared/node-entry.js:21686:42)
+    at Object.transform (file:///C:/Users/sruth/OneDrive/Desktop/Frontend_engineer/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64913:14)[39m
